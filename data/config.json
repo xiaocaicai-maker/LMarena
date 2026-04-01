@@ -1,0 +1,23 @@
+{
+  "version": "1.11.25",
+  "apiServerPort": 61011,
+  "apiKey": "123456",
+  "host": "127.0.0.1",
+  "enableGlobalSession": true,
+  "maxConcurrentRequests": 1,
+  "minRequestIntervalMs": 12000,
+  "verificationCooldownMs": 120000,
+  "upstreamRateLimitCooldownMs": 90000,
+  "modelCachePath": "data/models.json",
+  "availableModelCachePath": "data/available_models.json",
+  "fallbackModelPool": [
+    "gemini-2.5-flash",
+    "grok-4.1",
+    "deepseek-v3-0324"
+  ],
+  "userscriptExpectedPaths": [
+    "userscript/DeepSeek.personal.user.js",
+    "userscript/Gemini.personal.user.js"
+  ],
+  "userscriptExpectedPath": "userscript/DeepSeek.personal.user.js"
+}

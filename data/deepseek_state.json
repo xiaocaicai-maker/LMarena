@@ -1,0 +1,628 @@
+{
+  "current": {
+    "displayName": "deepseek-web",
+    "chatSessionId": "3502d877-a895-458a-96ef-633b6c30449e",
+    "thinkingEnabled": false,
+    "searchEnabled": false,
+    "source": "observed_browser",
+    "url": "https://chat.deepseek.com/a/chat/s/3502d877-a895-458a-96ef-633b6c30449e"
+  },
+  "requestTemplate": {
+    "type": "followup",
+    "url": "https://chat.deepseek.com/api/v0/chat/completion",
+    "body": {
+      "chat_session_id": "3502d877-a895-458a-96ef-633b6c30449e",
+      "parent_message_id": 6,
+      "prompt": "Qwen2.5-Coder-14B-Instruct（4-bit 量化）  这个接近gpt4 好像也不是特别厉害吧？",
+      "ref_file_ids": [],
+      "thinking_enabled": true,
+      "search_enabled": true,
+      "preempt": false
+    },
+    "source": "observed_browser",
+    "pageUrl": "https://chat.deepseek.com/a/chat/s/3502d877-a895-458a-96ef-633b6c30449e",
+    "chatSessionId": "3502d877-a895-458a-96ef-633b6c30449e",
+    "displayName": "deepseek-web-thinking-search",
+    "thinkingEnabled": true,
+    "searchEnabled": true,
+    "capturedAt": "2026-03-31T14:47:10.424Z"
+  },
+  "requestTemplatesByChatSessionId": {
+    "3c603702-d0f1-41c3-b26f-08b5bfd5f041": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "3c603702-d0f1-41c3-b26f-08b5bfd5f041",
+        "parent_message_id": 12,
+        "prompt": "1",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/3c603702-d0f1-41c3-b26f-08b5bfd5f041",
+      "chatSessionId": "3c603702-d0f1-41c3-b26f-08b5bfd5f041",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-26T04:46:15.066Z"
+    },
+    "858c4559-e379-4a0a-87db-842c9f5ee04e": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "858c4559-e379-4a0a-87db-842c9f5ee04e",
+        "parent_message_id": 14,
+        "prompt": "哈哈",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/858c4559-e379-4a0a-87db-842c9f5ee04e",
+      "chatSessionId": "858c4559-e379-4a0a-87db-842c9f5ee04e",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-26T05:44:11.579Z"
+    },
+    "3c453804-d3f7-49b2-bf31-47c6ebaea47f": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "3c453804-d3f7-49b2-bf31-47c6ebaea47f",
+        "parent_message_id": 4,
+        "prompt": "1",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/3c453804-d3f7-49b2-bf31-47c6ebaea47f",
+      "chatSessionId": "3c453804-d3f7-49b2-bf31-47c6ebaea47f",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-26T05:51:29.614Z"
+    },
+    "e2746404-978c-4881-b594-79fb59cd2471": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "e2746404-978c-4881-b594-79fb59cd2471",
+        "parent_message_id": 44,
+        "prompt": "哦哦",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/e2746404-978c-4881-b594-79fb59cd2471",
+      "chatSessionId": "e2746404-978c-4881-b594-79fb59cd2471",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-26T09:52:39.397Z"
+    },
+    "f5563b1e-88bf-49ce-a85e-4142fd917364": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "f5563b1e-88bf-49ce-a85e-4142fd917364",
+        "parent_message_id": 34,
+        "prompt": "1",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/f5563b1e-88bf-49ce-a85e-4142fd917364",
+      "chatSessionId": "f5563b1e-88bf-49ce-a85e-4142fd917364",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-26T13:07:54.892Z"
+    },
+    "8f98106a-089c-4f9a-937a-4a3b0460e087": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "8f98106a-089c-4f9a-937a-4a3b0460e087",
+        "parent_message_id": 4,
+        "prompt": "1",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/8f98106a-089c-4f9a-937a-4a3b0460e087",
+      "chatSessionId": "8f98106a-089c-4f9a-937a-4a3b0460e087",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-26T13:32:59.371Z"
+    },
+    "0ece064b-3327-44eb-a52f-f2e1ed35cf42": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "0ece064b-3327-44eb-a52f-f2e1ed35cf42",
+        "parent_message_id": 10,
+        "prompt": "假如这个窗口的上下文超了 还可以在这个窗口说话吗？",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/0ece064b-3327-44eb-a52f-f2e1ed35cf42",
+      "chatSessionId": "0ece064b-3327-44eb-a52f-f2e1ed35cf42",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-26T13:49:09.983Z"
+    },
+    "32e0d6bb-bb4b-4180-ac52-2d5fa10b92e0": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "32e0d6bb-bb4b-4180-ac52-2d5fa10b92e0",
+        "parent_message_id": 44,
+        "prompt": "",
+        "ref_file_ids": [
+          "file-1a16916e-8e19-4bfa-8f87-00c0aad6fcb5"
+        ],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/32e0d6bb-bb4b-4180-ac52-2d5fa10b92e0",
+      "chatSessionId": "32e0d6bb-bb4b-4180-ac52-2d5fa10b92e0",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-26T15:09:20.066Z"
+    },
+    "9297fa3a-1342-4cfc-83fb-432b72aa8089": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "9297fa3a-1342-4cfc-83fb-432b72aa8089",
+        "parent_message_id": 20,
+        "prompt": "还记得我们的任务吗",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/9297fa3a-1342-4cfc-83fb-432b72aa8089",
+      "chatSessionId": "9297fa3a-1342-4cfc-83fb-432b72aa8089",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-27T02:28:42.304Z"
+    },
+    "ca4b693d-14d9-4591-a4fd-025603f1c060": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "ca4b693d-14d9-4591-a4fd-025603f1c060",
+        "parent_message_id": 116,
+        "prompt": "啊啊",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/ca4b693d-14d9-4591-a4fd-025603f1c060",
+      "chatSessionId": "ca4b693d-14d9-4591-a4fd-025603f1c060",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-28T14:44:23.276Z"
+    },
+    "3f87c5e2-ff0b-4936-9ef3-816e8a05cbf2": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "3f87c5e2-ff0b-4936-9ef3-816e8a05cbf2",
+        "parent_message_id": 44,
+        "prompt": "1",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/3f87c5e2-ff0b-4936-9ef3-816e8a05cbf2",
+      "chatSessionId": "3f87c5e2-ff0b-4936-9ef3-816e8a05cbf2",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-28T15:00:20.119Z"
+    },
+    "4b98b0c5-7411-4c3c-afca-e3c46b90c50a": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "4b98b0c5-7411-4c3c-afca-e3c46b90c50a",
+        "parent_message_id": 34,
+        "prompt": "好吧",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/4b98b0c5-7411-4c3c-afca-e3c46b90c50a",
+      "chatSessionId": "4b98b0c5-7411-4c3c-afca-e3c46b90c50a",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T02:46:54.566Z"
+    },
+    "9111b33d-d8fb-4144-a55c-369503e50e94": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "9111b33d-d8fb-4144-a55c-369503e50e94",
+        "parent_message_id": 12,
+        "prompt": "1",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/9111b33d-d8fb-4144-a55c-369503e50e94",
+      "chatSessionId": "9111b33d-d8fb-4144-a55c-369503e50e94",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T04:33:31.250Z"
+    },
+    "4b1df02d-8c19-4650-b722-e44d187fe264": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "4b1df02d-8c19-4650-b722-e44d187fe264",
+        "parent_message_id": 16,
+        "prompt": "你上面没有调用工具吗？",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/4b1df02d-8c19-4650-b722-e44d187fe264",
+      "chatSessionId": "4b1df02d-8c19-4650-b722-e44d187fe264",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T05:01:21.756Z"
+    },
+    "6592d92e-eacb-4aee-9814-29e67e524ca0": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "6592d92e-eacb-4aee-9814-29e67e524ca0",
+        "parent_message_id": 28,
+        "prompt": "好的",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/6592d92e-eacb-4aee-9814-29e67e524ca0",
+      "chatSessionId": "6592d92e-eacb-4aee-9814-29e67e524ca0",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T05:33:08.889Z"
+    },
+    "1e5b7037-ae9b-49a3-8140-4f523352cbbd": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "1e5b7037-ae9b-49a3-8140-4f523352cbbd",
+        "parent_message_id": 14,
+        "prompt": "收到了回复1",
+        "ref_file_ids": [
+          "file-1880dc1e-780e-4a58-82f4-e3d97fc84161"
+        ],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/1e5b7037-ae9b-49a3-8140-4f523352cbbd",
+      "chatSessionId": "1e5b7037-ae9b-49a3-8140-4f523352cbbd",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T08:45:47.470Z"
+    },
+    "c42747de-9611-4541-905b-20ec7fe1394c": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "c42747de-9611-4541-905b-20ec7fe1394c",
+        "parent_message_id": 10,
+        "prompt": "",
+        "ref_file_ids": [
+          "file-3406093e-188b-4369-8014-298e21711872"
+        ],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/c42747de-9611-4541-905b-20ec7fe1394c",
+      "chatSessionId": "c42747de-9611-4541-905b-20ec7fe1394c",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T08:57:50.886Z"
+    },
+    "62d6aca7-668b-45e3-a44d-34f3dba356d1": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "62d6aca7-668b-45e3-a44d-34f3dba356d1",
+        "parent_message_id": 8,
+        "prompt": "",
+        "ref_file_ids": [
+          "file-f52dfcd5-d379-40cc-b911-a4dace8903be"
+        ],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/62d6aca7-668b-45e3-a44d-34f3dba356d1",
+      "chatSessionId": "62d6aca7-668b-45e3-a44d-34f3dba356d1",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T09:11:37.849Z"
+    },
+    "c7b5236a-dacd-46c1-add2-61c69a5c7b60": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "c7b5236a-dacd-46c1-add2-61c69a5c7b60",
+        "parent_message_id": 16,
+        "prompt": "哦哦",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/c7b5236a-dacd-46c1-add2-61c69a5c7b60",
+      "chatSessionId": "c7b5236a-dacd-46c1-add2-61c69a5c7b60",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T09:18:08.459Z"
+    },
+    "f96e4030-d76d-4824-a2e0-46bdb873050b": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "f96e4030-d76d-4824-a2e0-46bdb873050b",
+        "parent_message_id": 14,
+        "prompt": "",
+        "ref_file_ids": [
+          "file-3b54a554-cfe4-4524-a081-6a74ecaaebd9"
+        ],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/f96e4030-d76d-4824-a2e0-46bdb873050b",
+      "chatSessionId": "f96e4030-d76d-4824-a2e0-46bdb873050b",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T09:43:18.748Z"
+    },
+    "7b8ad32c-6e16-49fb-83c2-81809169e823": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "7b8ad32c-6e16-49fb-83c2-81809169e823",
+        "parent_message_id": 16,
+        "prompt": "啊啊",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/7b8ad32c-6e16-49fb-83c2-81809169e823",
+      "chatSessionId": "7b8ad32c-6e16-49fb-83c2-81809169e823",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T10:15:43.942Z"
+    },
+    "c2738532-a559-4c03-8875-679111c17885": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "c2738532-a559-4c03-8875-679111c17885",
+        "parent_message_id": 12,
+        "prompt": "oo",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/c2738532-a559-4c03-8875-679111c17885",
+      "chatSessionId": "c2738532-a559-4c03-8875-679111c17885",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T10:18:58.074Z"
+    },
+    "1cb2ef92-022e-429c-b9c9-b306df5f0dc1": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "1cb2ef92-022e-429c-b9c9-b306df5f0dc1",
+        "parent_message_id": 14,
+        "prompt": "",
+        "ref_file_ids": [
+          "file-04e0bc25-6f63-4a31-b4fb-df1780741e47"
+        ],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/1cb2ef92-022e-429c-b9c9-b306df5f0dc1",
+      "chatSessionId": "1cb2ef92-022e-429c-b9c9-b306df5f0dc1",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T10:22:18.444Z"
+    },
+    "4d7ed7dc-efdb-4756-a44b-fc96b20c98b0": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "4d7ed7dc-efdb-4756-a44b-fc96b20c98b0",
+        "parent_message_id": 16,
+        "prompt": "zaima",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/4d7ed7dc-efdb-4756-a44b-fc96b20c98b0",
+      "chatSessionId": "4d7ed7dc-efdb-4756-a44b-fc96b20c98b0",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T11:40:52.173Z"
+    },
+    "c0cbea59-87dc-4463-871e-a0bc1cbfc095": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "c0cbea59-87dc-4463-871e-a0bc1cbfc095",
+        "parent_message_id": 14,
+        "prompt": "我看看",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/c0cbea59-87dc-4463-871e-a0bc1cbfc095",
+      "chatSessionId": "c0cbea59-87dc-4463-871e-a0bc1cbfc095",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T11:48:54.869Z"
+    },
+    "605c11e5-e4d5-4ddd-9fad-3bd04cc55eaa": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "605c11e5-e4d5-4ddd-9fad-3bd04cc55eaa",
+        "parent_message_id": 14,
+        "prompt": "",
+        "ref_file_ids": [
+          "file-a4736505-9b56-44ae-b735-28d8f574b96f"
+        ],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/605c11e5-e4d5-4ddd-9fad-3bd04cc55eaa",
+      "chatSessionId": "605c11e5-e4d5-4ddd-9fad-3bd04cc55eaa",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T11:51:12.639Z"
+    },
+    "84ec8346-d61c-469f-9f73-60d8db8f21aa": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "84ec8346-d61c-469f-9f73-60d8db8f21aa",
+        "parent_message_id": 96,
+        "prompt": "1",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/84ec8346-d61c-469f-9f73-60d8db8f21aa",
+      "chatSessionId": "84ec8346-d61c-469f-9f73-60d8db8f21aa",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-30T14:58:37.969Z"
+    },
+    "7fc85d36-8cec-448d-b6ea-624de07e512d": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "7fc85d36-8cec-448d-b6ea-624de07e512d",
+        "parent_message_id": 8,
+        "prompt": "1",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/7fc85d36-8cec-448d-b6ea-624de07e512d",
+      "chatSessionId": "7fc85d36-8cec-448d-b6ea-624de07e512d",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-29T13:31:06.935Z"
+    },
+    "3502d877-a895-458a-96ef-633b6c30449e": {
+      "type": "followup",
+      "url": "https://chat.deepseek.com/api/v0/chat/completion",
+      "body": {
+        "chat_session_id": "3502d877-a895-458a-96ef-633b6c30449e",
+        "parent_message_id": 6,
+        "prompt": "Qwen2.5-Coder-14B-Instruct（4-bit 量化）  这个接近gpt4 好像也不是特别厉害吧？",
+        "ref_file_ids": [],
+        "thinking_enabled": true,
+        "search_enabled": true,
+        "preempt": false
+      },
+      "source": "observed_browser",
+      "pageUrl": "https://chat.deepseek.com/a/chat/s/3502d877-a895-458a-96ef-633b6c30449e",
+      "chatSessionId": "3502d877-a895-458a-96ef-633b6c30449e",
+      "displayName": "deepseek-web-thinking-search",
+      "thinkingEnabled": true,
+      "searchEnabled": true,
+      "capturedAt": "2026-03-31T14:47:10.424Z"
+    }
+  },
+  "updatedAt": "2026-03-31T14:53:26.349Z",
+  "lastTemplateClearReason": null
+}

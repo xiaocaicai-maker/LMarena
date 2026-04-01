@@ -1,0 +1,27 @@
+{
+  "name": "lmarena-bridge-personal",
+  "version": "1.11.25",
+  "description": "Personal-use multi-provider web bridge with OpenAI-compatible local API.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "agent": "node cli/agent.js",
+    "up-code": "node cli/cc.js",
+    "down-code": "node cli/down.js",
+    "test": "echo \"No tests yet\""
+  },
+  "bin": {
+    "arena-agent": "cli/agent.js",
+    "up-code": "cli/cc.js",
+    "down-code": "cli/down.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "ws": "^8.20.0"
+  }
+}

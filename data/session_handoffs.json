@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "handoff-mn6owjfe-6qf99h",
+      "createdAt": "2026-03-25T23:43:49.850Z",
+      "workspaceRoot": "D:\\1342",
+      "sessionId": "cc-mn6ot5kt-kp4u6d",
+      "summary": "Workspace: D:\\1342\n\nCurrent task:\n- 在这个文件夹里新增一个记事本文件 里面写hello world\n\nChanged paths in terminal session:\n- hello.txt\n\nCarry this context into the new Arena chat and continue the same task without asking the user to repeat it.",
+      "changedPaths": [
+        "hello.txt"
+      ]
+    }
+  ]
+}
